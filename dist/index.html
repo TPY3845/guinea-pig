@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<script src="script.js"></script>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <h1>你家天竺鼠，今天過得好嗎？</h1>
+    <p class="lead">天竺鼠新手飼主的口袋小幫手。在寵物店、餵食前、發現不對勁時，拿出手機馬上查。</p>
+    <div class="btns">
+      <a class="btn" href="#sounds">開始學習</a>
+      <a class="btn ghost" href="#quiz">直接挑戰測驗</a>
+    </div>
+    <div class="scene" id="scene" role="button" tabindex="0" aria-label="點一下天竺鼠，看牠開心地跳">
+      <svg viewBox="0 0 800 340" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e68a3a"/><stop offset="1" stop-color="#c4631c"/></linearGradient>
+          <g id="straw"><path d="M0 0 q20 -18 46 -10" fill="none" stroke="#c9a640" stroke-width="5" stroke-linecap="round"/></g>
+        </defs>
+        <ellipse cx="400" cy="318" rx="300" ry="26" fill="#b89640" opacity=".45"/>
+        <g id="hay"></g>
+        <g class="pig" id="pig">
+          <ellipse cx="400" cy="300" rx="150" ry="14" fill="#000" opacity=".15"/>
+          <path d="M260 230 C250 150 320 105 410 105 C500 105 560 140 565 205 C570 265 520 296 420 298 C320 300 268 285 260 230Z" fill="url(#fur)"/>
+          <path d="M455 112 C510 115 555 145 562 200 C548 170 515 150 470 150 C455 135 450 122 455 112Z" fill="#fff6e8"/>
+          <path d="M300 175 C320 150 360 140 385 150 C370 190 340 215 300 225 C290 210 292 190 300 175Z" fill="#fff6e8"/>
+          <ellipse cx="505" cy="125" rx="24" ry="16" fill="#a9541a" transform="rotate(-25 505 125)"/>
+          <ellipse cx="505" cy="128" rx="14" ry="8" fill="#e9a3a0" transform="rotate(-25 505 128)"/>
+          <circle cx="522" cy="178" r="12" fill="#1c140d"/><circle cx="526" cy="174" r="4" fill="#fff"/>
+          <ellipse cx="562" cy="215" rx="9" ry="7" fill="#e58a8a"/>
+          <path d="M556 228 q6 8 14 2" fill="none" stroke="#5a3515" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="335" cy="296" rx="22" ry="9" fill="#e9b9a6"/><ellipse cx="500" cy="296" rx="22" ry="9" fill="#e9b9a6"/>
+        </g>
+        <g id="bubble">
+          <path d="M600 40 h150 a20 20 0 0 1 20 20 v40 a20 20 0 0 1 -20 20 h-110 l-30 24 l6 -24 h-16 a20 20 0 0 1 -20 -20 v-40 a20 20 0 0 1 20 -20z" fill="#fff" stroke="#2b2116" stroke-width="3"/>
+          <text id="say" x="675" y="92" text-anchor="middle" font-size="30" font-weight="900" fill="#2b2116" font-family="Noto Sans TC, sans-serif">咻咻！</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<nav aria-label="網站導覽"><div class="scroll">
+  <a href="#sounds">聽懂叫聲</a><a href="#food">能不能吃</a><a href="#health">健康警訊</a><a href="#vet">找醫院</a><a href="#quiz">闖關測驗</a>
+</div></nav>
+
+<section class="band" id="sounds">
+  <div class="wrap">
+    <h2>牠在說什麼？</h2>
+    <p class="lead">天竺鼠會用不同的叫聲表達情緒。先猜猜看，再點卡片看答案。</p>
+      <div class="btns"><a target="_blank" rel="noopener" class="btn ghost" href="https://www.youtube.com/results?search_query=guinea+pig+sounds+and+meanings">▶ 到 YouTube 聽真實叫聲</a></div>
+  <br>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/oBaeD8brI58?si=Wb7sCakZ1kFJNDra" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div class="grid" id="soundGrid"></div>
+    <p class="small">資料來源：<a href="https://petmd.com/exotic/sounds-guinea-pigs">PetMD，獸醫師 Lauren Jones（2022）</a>；爆米花跳：<a href="https://www.webmd.com/pets/why-do-guinea-pigs-chatter-their-teeth">WebMD Pets</a></p>
+  </div>
+</section>
+
+<section class="band warm" id="food">
+  <div class="wrap">
+    <h2>餵前先查：這個能吃嗎？</h2>
+    <div class="vc">
+      <div class="card">
+        <h3>為什麼每天都要維生素 C</h3>
+        <p>天竺鼠和人類一樣，<b>無法自己製造維生素 C</b>，必須從食物中獲得。缺乏時可能毛色粗糙、跛腳、體重下降、腹瀉，嚴重時可能死亡。</p>
+        <p class="big">10 mg</p>
+        <p>每公斤體重每天至少需要的維生素 C；懷孕母鼠約需 30 mg。</p>
+      </div>
+      <div class="card">
+        <h3>一天的飲食大原則</h3>
+        <ol class="rules">
+          <li><b>牧草無限量</b>：提摩西草等禾本科牧草是主食。</li>
+          <li><b>專用飼料定量</b>：約每天 2 大匙，不能用兔子飼料代替。</li>
+          <li><b>每天新鮮蔬菜</b>：少量多樣，幾小時後收走剩菜。</li>
+          <li><b>水果只當點心</b>：不超過每天食量的 5%。</li>
+          <li><b>水隨時要有</b>：維生素 C 別加在水裡，很快就分解。</li>
+        </ol>
+      </div>
+    </div>
+    <h3 style="margin-top:28px">翻牌挑戰：點卡片看答案</h3>
+    <div class="grid" id="foodGrid"></div>
+    <p class="small">資料來源：<a href="https://www.merckvetmanual.com/all-other-pets/guinea-pigs/diet-for-a-guinea-pig">MSD 獸醫手冊：飲食</a>、<a href="https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs">MSD 獸醫手冊：營養問題</a>、<a href="https://healthtopics.vetmed.ucdavis.edu/node/1126">UC Davis 獸醫學院</a>。換食物要慢慢來，天竺鼠腸胃很敏感。</p>
+  </div>
+</section>
+
+<section class="band" id="health">
+  <div class="wrap">
+    <h2>牠不會說痛，你要會看</h2>
+    <p class="lead">天竺鼠常會隱藏病痛。餵食時花 1 分鐘，勾選今天觀察到的狀況。</p>
+    <div class="checks" id="checks"></div>
+    <div class="verdict" id="verdict" aria-live="polite">目前沒有勾選任何警訊。</div>
+    <div class="grid">
+      <div class="card"><h3>怕熱不怕冷</h3><p>適合約 18 到 26°C，高溫潮濕容易中暑，台灣夏天要特別注意。</p></div>
+      <div class="card"><h3>牙齒問題很常見</h3><p>在家很難發現，建議每年健康檢查一次。牧草能幫助磨牙。</p></div>
+      <div class="card"><h3>晨昏型動物</h3><p>天竺鼠偏好在清晨與黃昏活動，不要強迫牠配合飼主作息。</p></div>
+    </div>
+    <p class="small">資料來源：<a href="https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs">MSD 獸醫手冊</a>、<a href="https://healthtopics.vetmed.ucdavis.edu/node/1126">UC Davis 獸醫學院</a>、<a href="https://animal.moa.gov.tw/public/upload/Know_ArticleFile/251224011700058845FQRR5.pdf">農業部「哺乳類寵物飼養與照顧指南」</a>。本清單是提醒用途，無法取代獸醫診斷。</p>
+  </div>
+</section>
+
+<section class="band warm" id="vet">
+  <div class="wrap">
+    <h2>緊急時，附近哪裡能看天竺鼠？</h2>
+    <div class="mapcard">
+      <div>
+        <p>不是每間動物醫院都看天竺鼠這類特殊寵物。趁牠健康時先找好一間，把電話存進手機。</p>
+        <div class="btns"><a class="btn" href="https://www.google.com/maps/search/%E7%89%B9%E6%AE%8A%E5%AF%B5%E7%89%A9+%E5%8B%95%E7%89%A9%E9%86%AB%E9%99%A2">📍 找我附近的醫院</a></div>
+        <ul>
+          <li>先打電話問：「請問有看天竺鼠嗎？」</li>
+          <li>用有通風的外出籠，放入牧草。</li>
+          <li>記下症狀開始時間、最近吃了什麼，可拍影片給獸醫看。</li>
+        </ul>
+      </div>
+      <div class="mapfig">
+        <!-- 想換成固定一間醫院：把 q= 後面改成那間醫院的名稱或地址 -->
+        <iframe title="附近動物醫院地圖" loading="lazy" src="https://maps.google.com/maps?q=%E7%89%B9%E6%AE%8A%E5%AF%B5%E7%89%A9%20%E5%8B%95%E7%89%A9%E9%86%AB%E9%99%A2&z=13&output=embed"></iframe>
+      </div>
+    </div>
+    <p class="small">在手機上打開按鈕，Google 地圖會依你所在的位置列出附近結果。</p>
+  </div>
+</section>
+
+<section class="band quiz" id="quiz">
+  <div class="wrap">
+    <h2>你是合格的天竺鼠飼主嗎？</h2>
+    <p class="lead">5 題闖關，答完馬上看分數。</p>
+    <div class="qbox" id="qbox"></div>
+    <!-- 想改用 Google 表單：表單按「傳送」→「<>」複製 iframe，貼在這裡，height 建議設 1500 -->
+    <!-- <div class="btns"><a class="btn ghost" href="#">填寫學習回饋表單（換成你的 Google 表單連結）</a></div>
+  </div>-->
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <h3>資料來源</h3>
+    <ul>
+      <li><a href="https://www.merckvetmanual.com/all-other-pets/guinea-pigs/diet-for-a-guinea-pig">MSD 獸醫手冊：Diet for a Guinea Pig</a></li>
+      <li><a href="https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs">MSD 獸醫手冊：Nutritional Problems of Guinea Pigs</a></li>
+      <li><a href="https://healthtopics.vetmed.ucdavis.edu/node/1126">UC Davis 獸醫學院：Guinea Pig Care</a></li>
+      <li><a href="https://petmd.com/exotic/sounds-guinea-pigs">PetMD：Sounds of Guinea Pigs</a></li>
+      <li><a href="https://animal.moa.gov.tw/public/upload/Know_ArticleFile/251224011700058845FQRR5.pdf">農業部：哺乳類寵物飼養與照顧指南</a></li>
+    </ul>
+    <p class="small" style="color:#c9b48e"> 國立陽明交通大學教育研究所 行動學習課程作品｜天竺鼠新手飼主行動學習網站</p>
+  </div>
+</footer>
