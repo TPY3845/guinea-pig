@@ -86,3 +86,6 @@ footer{background:#2b2116;color:#f5ead2}
 footer a{color:#f5ead2}
 footer ul{padding-left:1.2em;margin:.5em 0}
 @media(max-width:720px){.vc,.mapcard{grid-template-columns:minmax(0,1fr)}}
+/* 所有 YouTube 嵌入影片自動符合螢幕寬度（就算沒包 .video 也有效） */
+iframe[src*="youtube.com"],iframe[src*="youtube-nocookie.com"]{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;border:0;border-radius:16px;margin-top:16px}
+.video iframe{max-width:none;margin-top:0;border-radius:0}
